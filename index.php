@@ -5,6 +5,7 @@
 
     if($_SERVER['REQUEST_METHOD'] == "POST"){
 
+        // aqui mostra da onde ele vai tirar o "usuario" e "senha"
         $usuario = $_POST["usuario"];
         $senha = $_POST["senha"];
         
@@ -12,6 +13,7 @@
 
         $resultado = $conn->query($sql);
 
+        // ele ve todas as linhas onde esta os nome e senha do usuario
         if ($resultado->num_rows > 0){
             $_SESSION["usuario"] = $usuario;
             header("Location: public/home.php");
@@ -30,7 +32,7 @@
 </head>
 <body>
     <h1>Sitema de Login Simples</h1>
-
+    <!-- aqu fala o metodo usado e os inputs e labels -->
     <form method="POST">
         <label>Usuário:</label>
         <input type="text" name="usuario">
@@ -44,7 +46,7 @@
                 echo $erro;
             };
 
-            // esse erro serve ara alguma coisa
+            // esse erro serve pra mostrar que esta errado
         
         ?>
         <br>
