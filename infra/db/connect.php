@@ -1,5 +1,5 @@
 <?php
-
+    //conecta o codigo ao mysql
     $host = "localhost";
     $user = "root";
     $pass = "root";
